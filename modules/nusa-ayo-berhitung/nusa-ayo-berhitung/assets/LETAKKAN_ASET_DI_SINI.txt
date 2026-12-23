@@ -1,0 +1,1 @@
+Salin logo_nusa.png, icon_nusa.png, dan musik_beranda.mp3 ke folder ini.

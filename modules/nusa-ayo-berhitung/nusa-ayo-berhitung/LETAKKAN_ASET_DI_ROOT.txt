@@ -1,0 +1,1 @@
+Salin icon_nusa.png, logo_nusa.png, dan musik_beranda.mp3 sejajar dengan index.html (sama seperti NUSA Ayo Menulis).
