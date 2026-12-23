@@ -534,7 +534,7 @@ function renderDoaStage(data) {
 
   document.getElementById("btnListenDoa").addEventListener("click", () => {
     sfx.pop();
-    speakText(item.arab, "ar-SA", 0.78);
+    playAudioUrl(item.audio || "", item.arab, "ar-SA");
   });
   document.getElementById("btnGotStar").addEventListener("click", () => {
     addStar(1, `MasyaAllah! Hafal ${item.judul} ⭐`);
