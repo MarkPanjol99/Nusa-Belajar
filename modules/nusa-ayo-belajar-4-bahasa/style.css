@@ -1972,3 +1972,44 @@ th { background: #f8fafc; font-weight: 800; color: #334155; }
   transform: translateY(2px);
   box-shadow: 0 1px 0 #1d4ed8;
 }
+
+/* === Fix tombol Hub agar tidak terpotong di HP === */
+@media (max-width: 600px) {
+  .nusa-topbar {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 8px 10px;
+  }
+  .nusa-topbar-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 5px;
+    width: 100%;
+  }
+  .tb-pill {
+    font-size: 0.72rem;
+    padding: 5px 9px;
+  }
+}
+
+/* === Fix scroll & touch di HP (NUSA 4 Bahasa) === */
+html, body {
+  overflow-x: clip !important;
+  overflow-y: auto !important;
+  height: auto !important;
+  min-height: 100dvh;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: auto !important;
+  touch-action: pan-y !important;
+}
+* {
+  touch-action: pan-y;
+}
+button, a, input, select, .nusa-mod-card, .nusa-level-card, .nusa-trophy-strip, .pilihan-btn, .huruf-btn {
+  touch-action: manipulation;
+}
+.tablet-shell, .tablet-screen, .kid-world, .kid-scroll-area {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
