@@ -1797,30 +1797,43 @@ html, body {
   accent-color: #16a34a;
   cursor: pointer;
 }
-/* === 7 Floating Chip di Hero Beranda === */
-.chip-1 { top: -4px; left: -12px; color: #1d4ed8; border-color: #bfdbfe; }
-.chip-2 { top: 8px; right: -18px; color: #15803d; border-color: #bbf7d0; }
-.chip-3 { top: 44%; left: -34px; color: #c2410c; border-color: #fed7aa; }
-.chip-4 { top: 42%; right: -30px; color: #7e22ce; border-color: #e9d5ff; }
-.chip-5 { bottom: 18px; left: -20px; color: #be185d; border-color: #fbcfe8; }
-.chip-6 { bottom: 18px; right: -16px; color: #0f766e; border-color: #99f6e4; }
-.chip-7 { bottom: -16px; left: 50%; transform: translateX(-50%); color: #4338ca; border-color: #c7d2fe; }
+/* === 7 Floating Chip di Hero Beranda (Fix Melar & Tumpuk) === */
+.hero-art {
+  position: relative;
+  min-height: 250px;
+}
+
+.floating-chip {
+  height: auto !important;
+  line-height: 1.2 !important;
+  padding: 7px 13px !important;
+  font-size: 0.85rem !important;
+  border-radius: 999px !important;
+}
+
+.chip-1 { top: -2px;  bottom: auto; left: -10px;  right: auto; color: #1d4ed8; border-color: #bfdbfe; }
+.chip-2 { top: -2px;  bottom: auto; right: -10px; left: auto;  color: #15803d; border-color: #bbf7d0; }
+.chip-3 { top: 38%;   bottom: auto; left: -34px;  right: auto; color: #c2410c; border-color: #fed7aa; }
+.chip-4 { top: 38%;   bottom: auto; right: -34px; left: auto;  color: #7e22ce; border-color: #e9d5ff; }
+.chip-5 { top: auto;  bottom: 24px; left: -16px;  right: auto; color: #be185d; border-color: #fbcfe8; }
+.chip-6 { top: auto;  bottom: 24px; right: -16px; left: auto;  color: #0f766e; border-color: #99f6e4; }
+.chip-7 { top: auto;  bottom: -14px; left: 50%;   right: auto; transform: translateX(-50%); color: #4338ca; border-color: #c7d2fe; }
 
 @media (max-width: 699px) {
   .hero-art {
-    min-height: 210px !important;
-    margin-bottom: 12px;
+    min-height: 240px !important;
+    margin-bottom: 18px;
   }
   .floating-chip {
     display: inline-flex !important;
     font-size: 0.72rem !important;
     padding: 5px 10px !important;
   }
-  .chip-1 { top: -2px; left: 4%; }
-  .chip-2 { top: -2px; right: 4%; }
-  .chip-3 { top: 40%; left: 0; }
-  .chip-4 { top: 40%; right: 0; }
-  .chip-5 { bottom: 18px; left: 2%; }
-  .chip-6 { bottom: 18px; right: 2%; }
-  .chip-7 { bottom: -12px; left: 50%; transform: translateX(-50%); }
+  .chip-1 { top: 0;     bottom: auto; left: 4%;   right: auto; }
+  .chip-2 { top: 0;     bottom: auto; right: 4%;  left: auto; }
+  .chip-3 { top: 38%;   bottom: auto; left: 0;    right: auto; }
+  .chip-4 { top: 38%;   bottom: auto; right: 0;   left: auto; }
+  .chip-5 { top: auto;  bottom: 26px; left: 2%;   right: auto; }
+  .chip-6 { top: auto;  bottom: 26px; right: 2%;  left: auto; }
+  .chip-7 { top: auto;  bottom: -10px; left: 50%; right: auto; transform: translateX(-50%); }
 }
