@@ -28,7 +28,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Hewan 'ASADUN (أَسَدٌ)' adalah...",
+      "tanya": "Hewan 'Asadun (أَسَدٌ)' adalah...",
       "gambar": "🦁",
       "pilihan": [
         "Singa",
@@ -39,7 +39,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Hewan 'FIILUN (فِيلٌ)' adalah...",
+      "tanya": "Hewan 'Fiilun (فِيلٌ)' adalah...",
       "gambar": "🐘",
       "pilihan": [
         "Gajah",
@@ -61,7 +61,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Hewan 'ARNABUN (أَرْنَبٌ)' adalah...",
+      "tanya": "Dengarkan! Hewan 'Arnabun (أَرْنَبٌ)' adalah...",
       "gambar": "🐰",
       "pilihan": [
         "Kelinci",
@@ -72,7 +72,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Hewan 'NAMLA' artinya...",
+      "tanya": "Dengarkan! Hewan 'Namla' artinya...",
       "gambar": "🐜",
       "pilihan": [
         "Semut",
@@ -94,15 +94,15 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Singa' (Latin): 'ASAD'!",
+      "tanya": "Susun kata 'Singa' (Latin): 'Asad'!",
       "gambar": "🦁",
-      "jawaban": "ASAD"
+      "jawaban": "Asad"
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Gajah' (Latin): 'FIIL'!",
+      "tanya": "Susun kata 'Gajah' (Latin): 'Fiil'!",
       "gambar": "🐘",
-      "jawaban": "FIIL"
+      "jawaban": "Fiil"
     }
   ]
 });
