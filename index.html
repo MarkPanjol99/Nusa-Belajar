@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="shared/hub.css?v=18" />
+  <link rel="stylesheet" href="shared/hub.css?v=19" />
 </head>
 <body>
   <!-- Musik Latar Beranda -->
@@ -74,7 +74,7 @@
       <div class="hero-copy">
         <div class="hero-eyebrow">
           <span class="dot-live"></span>
-          <span>7 Modul Terpadu · Belajar Interaktif</span>
+          <span>8 Modul Terpadu · Belajar Interaktif</span>
         </div>
         <h1 id="heroTitleGuest">Belajar Seru Bersama <span class="hero-accent">NUSA</span>!<br />Main, Coba &amp; Kumpulkan Bintang</h1>
         <h1 id="heroTitleUser" class="hidden">Halo, <button id="btnEditName" class="name-chip" type="button" title="Klik untuk ganti nama"><span id="childNameDisplay">Teman Kecil</span> <span class="edit-pen">✎</span></button>!<br />Mau main &amp; belajar apa hari ini?</h1>
@@ -86,7 +86,7 @@
 
         <div id="guestHighlights" class="guest-highlights">
           <div class="gh-pill"><span>🔊</span> Suara Indonesia</div>
-          <div class="gh-pill"><span>🎮</span> 7 Modul Interaktif</div>
+          <div class="gh-pill"><span>🎮</span> 8 Modul Interaktif</div>
           <div class="gh-pill"><span>🏆</span> Bintang &amp; Piala</div>
         </div>
 
@@ -130,10 +130,11 @@
         <div class="floating-chip chip-5">🖌️ Warna</div>
         <div class="floating-chip chip-6">🕌 Ngaji</div>
         <div class="floating-chip chip-7">🌍 Bahasa</div>
+        <div class="floating-chip chip-8">🧩 Logika</div>
       </div>
     </section>
 
-    <!-- 7 Kartu Dunia -->
+    <!-- 8 Kartu Dunia -->
     <section id="worldsSection" class="worlds-section" aria-label="Pilih Modul Belajar">
       <div class="worlds-grid">
         <!-- 1. Membaca -->
@@ -272,6 +273,26 @@
           </div>
           <div class="wc-footer">
             <div class="wc-progress"><span id="bar-bahasa" style="width: 0%;"></span></div>
+            <span class="wc-cta">Mulai Main ➜</span>
+          </div>
+        </a>
+
+        <!-- 8. Ayo Logika & Puzzle -->
+        <a class="world-card world-cyan" href="modules/nusa-ayo-logika/index.html" data-module="logika" data-speak="Ayo Logika dan Puzzle! Latih fokus, pola, bayangan, dan ingat gambar.">
+          <div class="wc-top">
+            <span class="wc-tag">11 Materi</span>
+            <span class="wc-star">⭐ <b id="stars-logika">0</b></span>
+          </div>
+          <div class="wc-body">
+            <div class="wc-icon">🧩</div>
+            <div class="wc-info">
+              <h2>Ayo Logika &amp; Puzzle</h2>
+              <p>Cari yang beda, bayangan, pola, ingat gambar, hingga sebab-akibat.</p>
+              <div class="wc-chips"><span>Memory Card</span><span>Pola</span><span>Level 1–10</span></div>
+            </div>
+          </div>
+          <div class="wc-footer">
+            <div class="wc-progress"><span id="bar-logika" style="width: 0%;"></span></div>
             <span class="wc-cta">Mulai Main ➜</span>
           </div>
         </a>
@@ -437,6 +458,7 @@
             <label class="akses-chip"><input type="checkbox" value="mewarnai" /> 🖌️ Mewarnai</label>
             <label class="akses-chip"><input type="checkbox" value="mengaji" /> 🕌 Mengaji</label>
             <label class="akses-chip"><input type="checkbox" value="bahasa" /> 🌍 4 Bahasa</label>
+            <label class="akses-chip"><input type="checkbox" value="logika" /> 🧩 Logika</label>
           </div>
         </div>
         <button type="submit" class="btn-save btn-add-siswa">+ Tambah</button>
@@ -447,7 +469,7 @@
     <section class="td-panel">
       <div class="td-panel-head">
         <h2>📊 Daftar Siswa &amp; Rekap Bintang</h2>
-        <p id="rekapSubtitle">Rincian perolehan bintang dan izin akses untuk seluruh 7 modul belajar.</p>
+        <p id="rekapSubtitle">Rincian perolehan bintang dan izin akses untuk seluruh 8 modul belajar.</p>
       </div>
       <div id="studentRekapList" class="rekap-list td-rekap-list">
         <p class="rekap-empty">Memuat data siswa...</p>
@@ -604,6 +626,7 @@
             <label class="akses-chip"><input type="checkbox" value="mewarnai" /> 🖌️ Mewarnai</label>
             <label class="akses-chip"><input type="checkbox" value="mengaji" /> 🕌 Mengaji</label>
             <label class="akses-chip"><input type="checkbox" value="bahasa" /> 🌍 4 Bahasa</label>
+            <label class="akses-chip"><input type="checkbox" value="logika" /> 🧩 Logika</label>
           </div>
         </div>
 
@@ -618,7 +641,7 @@
   <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
   <div id="toast" class="toast hidden"></div>
 
-  <script src="config.js?v=18"></script>
-  <script src="hub.js?v=18"></script>
+  <script src="config.js?v=19"></script>
+  <script src="hub.js?v=19"></script>
 </body>
 </html>
