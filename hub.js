@@ -11,7 +11,8 @@
     { id: "menggambar", label: "Menggambar", icon: "🎨" },
     { id: "mewarnai", label: "Mewarnai", icon: "🖌️" },
     { id: "mengaji", label: "Mengaji", icon: "🕌" },
-    { id: "bahasa", label: "4 Bahasa", icon: "🌍" }
+    { id: "bahasa", label: "4 Bahasa", icon: "🌍" },
+    { id: "logika", label: "Logika", icon: "🧩" }
   ];
   const MODULE_IDS = ALL_MODULES.map((m) => m.id);
 
@@ -78,7 +79,7 @@
 
   function formatAksesRingkas(aksesArr) {
     const arr = normalizeAkses(aksesArr, "siswa");
-    if (arr.includes("ALL")) return "Semua (7 modul)";
+    if (arr.includes("ALL")) return "Semua (8 modul)";
     if (!arr.length) return "Belum ada izin";
     return arr.map((id) => ALL_MODULES.find((m) => m.id === id)?.label || id).join(", ");
   }
