@@ -28,7 +28,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'UDZUNUN (أُذُنٌ)' artinya adalah...",
+      "tanya": "Kata 'Udzunun (أُذُنٌ)' artinya adalah...",
       "gambar": "👂",
       "pilihan": [
         "Telinga",
@@ -61,7 +61,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'RA'SUN (رَأْسٌ)' artinya...",
+      "tanya": "Dengarkan! Kata 'Ra'sun (رَأْسٌ)' artinya...",
       "gambar": "👦",
       "pilihan": [
         "Kepala",
@@ -72,7 +72,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'FAMUN (فَمٌ)' artinya...",
+      "tanya": "Dengarkan! Kata 'Famun (فَمٌ)' artinya...",
       "gambar": "👄",
       "pilihan": [
         "Mulut",
@@ -94,13 +94,13 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Tangan' (Latin): 'YADUN'!",
+      "tanya": "Susun kata 'Tangan' (Latin): 'Yadun'!",
       "gambar": "✋",
       "jawaban": "YADUN"
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Mulut' (Latin): 'FAMUN'!",
+      "tanya": "Susun kata 'Mulut' (Latin): 'Famun'!",
       "gambar": "👄",
       "jawaban": "FAMUN"
     }
