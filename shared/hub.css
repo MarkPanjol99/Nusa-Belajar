@@ -1797,43 +1797,60 @@ html, body {
   accent-color: #16a34a;
   cursor: pointer;
 }
-/* === 7 Floating Chip di Hero Beranda (Fix Melar & Tumpuk) === */
+
+
+/* === Modul ke-8: Ayo Logika & Puzzle + 8 Floating Chips (v19) === */
+.world-cyan {
+  background: linear-gradient(135deg, #ffffff 0%, #ecfeff 100%);
+  border-color: #a5f3fc;
+  box-shadow: 0 8px 0 #67e8f9, 0 18px 28px rgba(8, 145, 178, 0.12);
+}
+.world-cyan::before { background: #67e8f9; }
+.world-cyan .wc-tag { background: #cffafe; color: #0e7490; }
+.world-cyan .wc-icon { background: linear-gradient(180deg, #cffafe, #a5f3fc); }
+.world-cyan .wc-info h2 { color: #0e7490; }
+.world-cyan .wc-progress span { background: #06b6d4; }
+.world-cyan .wc-cta { background: linear-gradient(180deg, #06b6d4, #0e7490); }
+
+/* 8 Floating Chip di Hero Beranda (Fix Melar & Tumpuk) */
 .hero-art {
   position: relative;
-  min-height: 250px;
+  min-height: 265px;
 }
 
 .floating-chip {
   height: auto !important;
   line-height: 1.2 !important;
-  padding: 7px 13px !important;
-  font-size: 0.85rem !important;
+  padding: 6px 12px !important;
+  font-size: 0.8rem !important;
   border-radius: 999px !important;
 }
 
-.chip-1 { top: -2px;  bottom: auto; left: -10px;  right: auto; color: #1d4ed8; border-color: #bfdbfe; }
-.chip-2 { top: -2px;  bottom: auto; right: -10px; left: auto;  color: #15803d; border-color: #bbf7d0; }
-.chip-3 { top: 38%;   bottom: auto; left: -34px;  right: auto; color: #c2410c; border-color: #fed7aa; }
-.chip-4 { top: 38%;   bottom: auto; right: -34px; left: auto;  color: #7e22ce; border-color: #e9d5ff; }
-.chip-5 { top: auto;  bottom: 24px; left: -16px;  right: auto; color: #be185d; border-color: #fbcfe8; }
-.chip-6 { top: auto;  bottom: 24px; right: -16px; left: auto;  color: #0f766e; border-color: #99f6e4; }
-.chip-7 { top: auto;  bottom: -14px; left: 50%;   right: auto; transform: translateX(-50%); color: #4338ca; border-color: #c7d2fe; }
+.chip-1 { top: 0;    bottom: auto; left: -12px;  right: auto; color: #1d4ed8; border-color: #bfdbfe; }
+.chip-2 { top: 0;    bottom: auto; right: -12px; left: auto;  color: #15803d; border-color: #bbf7d0; }
+.chip-3 { top: 28%;  bottom: auto; left: -34px;  right: auto; color: #c2410c; border-color: #fed7aa; }
+.chip-4 { top: 28%;  bottom: auto; right: -34px; left: auto;  color: #7e22ce; border-color: #e9d5ff; }
+.chip-5 { top: 58%;  bottom: auto; left: -30px;  right: auto; color: #be185d; border-color: #fbcfe8; }
+.chip-6 { top: 58%;  bottom: auto; right: -30px; left: auto;  color: #0f766e; border-color: #99f6e4; }
+.chip-7 { top: auto; bottom: 0;    left: -10px;  right: auto; color: #4338ca; border-color: #c7d2fe; }
+.chip-8 { top: auto; bottom: 0;    right: -10px; left: auto;  color: #0e7490; border-color: #a5f3fc; }
 
 @media (max-width: 699px) {
   .hero-art {
-    min-height: 240px !important;
-    margin-bottom: 18px;
+    min-height: 255px !important;
+    margin-bottom: 14px;
   }
   .floating-chip {
     display: inline-flex !important;
-    font-size: 0.72rem !important;
-    padding: 5px 10px !important;
+    font-size: 0.7rem !important;
+    padding: 5px 9px !important;
   }
-  .chip-1 { top: 0;     bottom: auto; left: 4%;   right: auto; }
-  .chip-2 { top: 0;     bottom: auto; right: 4%;  left: auto; }
-  .chip-3 { top: 38%;   bottom: auto; left: 0;    right: auto; }
-  .chip-4 { top: 38%;   bottom: auto; right: 0;   left: auto; }
-  .chip-5 { top: auto;  bottom: 26px; left: 2%;   right: auto; }
-  .chip-6 { top: auto;  bottom: 26px; right: 2%;  left: auto; }
-  .chip-7 { top: auto;  bottom: -10px; left: 50%; right: auto; transform: translateX(-50%); }
+  .chip-1 { top: 0;    bottom: auto; left: 2%;   right: auto; }
+  .chip-2 { top: 0;    bottom: auto; right: 2%;  left: auto; }
+  .chip-3 { top: 28%;  bottom: auto; left: 0;    right: auto; }
+  .chip-4 { top: 28%;  bottom: auto; right: 0;   left: auto; }
+  .chip-5 { top: 58%;  bottom: auto; left: 0;    right: auto; }
+  .chip-6 { top: 58%;  bottom: auto; right: 0;   left: auto; }
+  .chip-7 { top: auto; bottom: 0;    left: 2%;   right: auto; }
+  .chip-8 { top: auto; bottom: 0;    right: 2%;  left: auto; }
 }
