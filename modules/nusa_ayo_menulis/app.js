@@ -1781,6 +1781,17 @@
     }
   }
 
+  const ROUTE_KEY = "nusa_menulis_route_v1";
+  function saveRoute(name, levelId = "") {
+    try {
+      sessionStorage.setItem(ROUTE_KEY, JSON.stringify({ view: name, level: levelId }));
+    } catch (_) {}
+    const hash = name === "level" && levelId ? `#level/${levelId}` : name === "menu" ? "#menu" : "#home";
+    try {
+      if (window.location.hash !== hash) history.replaceState(null, "", hash);
+    } catch (_) {}
+  }
+
   function showView(name) {
     viewName = name;
     homeView.classList.toggle("hidden", name !== "home");
@@ -1788,6 +1799,7 @@
     levelView.classList.toggle("hidden", name !== "level");
     btnBack.classList.toggle("hidden", name === "home");
     headerTitle.textContent = name === "level" && currentLevel ? currentLevel.title : "NUSA Ayo Menulis";
+    saveRoute(name, name === "level" && currentLevel ? currentLevel.id : "");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -2246,5 +2258,25 @@
 
   updateStats();
   btnMusic.classList.add("muted");
-  showView("home");
+  (function restoreRoute() {
+    const h = (window.location.hash || "").replace(/^#/, "");
+    if (h.startsWith("level/")) {
+      const lid = h.slice(6);
+      if (LEVELS.some((l) => l.id === lid)) { openLevel(lid); return; }
+    } else if (h === "menu") {
+      showView("menu");
+      return;
+    }
+    try {
+      const r = JSON.parse(sessionStorage.getItem(ROUTE_KEY) || "null");
+      if (r && r.view === "level" && r.level && LEVELS.some((l) => l.id === r.level)) {
+        openLevel(r.level);
+        return;
+      } else if (r && r.view === "menu") {
+        showView("menu");
+        return;
+      }
+    } catch (_) {}
+    showView("home");
+  })();
 })();
