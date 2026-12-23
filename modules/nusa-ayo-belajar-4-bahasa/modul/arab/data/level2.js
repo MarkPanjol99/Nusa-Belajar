@@ -28,7 +28,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Warna 'AKHDHAR (أَخْضَرُ)' artinya adalah...",
+      "tanya": "Warna 'Akhdar (أَخْضَرُ)' artinya adalah...",
       "gambar": "🟢",
       "pilihan": [
         "Hijau",
@@ -39,7 +39,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Warna 'AZRAQ (أَزْرَقُ)' artinya adalah...",
+      "tanya": "Warna 'Azraq (أَزْرَقُ)' artinya adalah...",
       "gambar": "🔵",
       "pilihan": [
         "Biru",
@@ -94,13 +94,13 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata warna 'Merah' (Latin): 'AHMAR'!",
+      "tanya": "Susun kata warna 'Merah' (Latin): 'Ahmar'!",
       "gambar": "🔴",
       "jawaban": "AHMAR"
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata warna 'Biru' (Latin): 'AZRAQ'!",
+      "tanya": "Susun kata warna 'Biru' (Latin): 'Azraq'!",
       "gambar": "🔵",
       "jawaban": "AZRAQ"
     }
