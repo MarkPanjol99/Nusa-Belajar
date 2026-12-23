@@ -4,7 +4,7 @@
 (function () {
   const SESSION_KEY = "nusa_session_v1";
   const LOCAL_DB_KEY = "nusa_local_db_v1";
-  const ALL_MODULES = ["membaca", "menulis", "berhitung", "menggambar", "mewarnai", "mengaji", "bahasa"];
+  const ALL_MODULES = ["membaca", "menulis", "berhitung", "menggambar", "mewarnai", "mengaji", "bahasa", "logika"];
 
   function getSession() {
     try {
