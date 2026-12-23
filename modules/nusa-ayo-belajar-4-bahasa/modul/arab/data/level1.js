@@ -28,7 +28,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Angka 'KHAMSAH (خَمْسَةٌ)' adalah angka...",
+      "tanya": "Angka 'Khamsah (خَمْسَةٌ)' adalah angka...",
       "gambar": "5️⃣",
       "pilihan": [
         "Lima",
@@ -39,7 +39,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Angka 'SITTAH (سِتَّةٌ)' adalah angka...",
+      "tanya": "Angka 'Sittah (سِتَّةٌ)' adalah angka...",
       "gambar": "6️⃣",
       "pilihan": [
         "Enam",
@@ -61,7 +61,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Angka 'TSAMANIYAH (ثَمَانِيَةٌ)' adalah...",
+      "tanya": "Angka 'Tsamaniyah (ثَمَانِيَةٌ)' adalah...",
       "gambar": "8️⃣",
       "pilihan": [
         "Delapan",
@@ -94,7 +94,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Angka 'WAHID' adalah angka...",
+      "tanya": "Dengarkan! Angka 'Wahid' adalah angka...",
       "gambar": "1️⃣",
       "pilihan": [
         "Satu",
@@ -105,7 +105,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Angka 'ITSNAN' adalah angka...",
+      "tanya": "Dengarkan! Angka 'Itsnan' adalah angka...",
       "gambar": "2️⃣",
       "pilihan": [
         "Dua",
