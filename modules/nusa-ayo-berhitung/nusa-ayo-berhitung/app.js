@@ -143,12 +143,28 @@ function launchConfetti() {
 
 // Navigation
 let currentView = "homeView";
+const ROUTE_KEY = "nusa_berhitung_route_v1";
+function saveRoute(viewId, levelKey = "") {
+  try {
+    sessionStorage.setItem(ROUTE_KEY, JSON.stringify({ view: viewId, level: levelKey }));
+  } catch (_) {}
+  const hash = (viewId === "levelView" || viewId === "boardView") && levelKey
+    ? `#level/${levelKey}`
+    : viewId === "menuView"
+      ? "#menu"
+      : "#home";
+  try {
+    if (window.location.hash !== hash) history.replaceState(null, "", hash);
+  } catch (_) {}
+}
+
 function showView(viewId) {
   currentView = viewId;
   ["homeView", "menuView", "boardView", "levelView"].forEach((id) => {
     $(id).classList.toggle("hidden", id !== viewId);
   });
   $("btnBack").classList.toggle("hidden", viewId === "homeView");
+  saveRoute(viewId, (viewId === "levelView" || viewId === "boardView") ? (state.currentLevel || "") : "");
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -504,4 +520,24 @@ $("btnMusic").addEventListener("click", () => {
 
 loadState();
 updateStatsUI();
-showView("homeView");
+(function restoreRoute() {
+  const h = (window.location.hash || "").replace(/^#/, "");
+  if (h.startsWith("level/")) {
+    const lk = h.slice(6);
+    if (LEVEL_META[lk]) { openLevel(lk); return; }
+  } else if (h === "menu") {
+    showView("menuView");
+    return;
+  }
+  try {
+    const r = JSON.parse(sessionStorage.getItem(ROUTE_KEY) || "null");
+    if (r && (r.view === "levelView" || r.view === "boardView") && r.level && LEVEL_META[r.level]) {
+      openLevel(r.level);
+      return;
+    } else if (r && r.view === "menuView") {
+      showView("menuView");
+      return;
+    }
+  } catch (_) {}
+  showView("homeView");
+})();
