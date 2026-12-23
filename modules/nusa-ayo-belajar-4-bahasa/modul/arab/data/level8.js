@@ -28,7 +28,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'NAJMUN (نَجْمٌ)' artinya adalah...",
+      "tanya": "Kata 'Najmun (نَجْمٌ)' artinya adalah...",
       "gambar": "⭐",
       "pilihan": [
         "Bintang",
@@ -50,7 +50,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'MATHARUN (مَطَرٌ)' artinya...",
+      "tanya": "Kata 'Matharun (مَطَرٌ)' artinya...",
       "gambar": "🌧️",
       "pilihan": [
         "Hujan",
@@ -61,7 +61,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'SYAJARAH (شَجَرَةٌ)' artinya...",
+      "tanya": "Dengarkan! Kata 'Syajarah (شَجَرَةٌ)' artinya...",
       "gambar": "🌳",
       "pilihan": [
         "Pohon",
@@ -72,7 +72,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'ARDHUN (أَرْضٌ)' artinya...",
+      "tanya": "Dengarkan! Kata 'Ardhun (أَرْضٌ)' artinya...",
       "gambar": "🌍",
       "pilihan": [
         "Bumi / Tanah",
@@ -94,15 +94,15 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Bulan' (Latin): 'QAMAR'!",
+      "tanya": "Susun kata 'Bulan' (Latin): 'Qanar'!",
       "gambar": "🌙",
-      "jawaban": "QAMAR"
+      "jawaban": "Qamar"
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Bintang' (Latin): 'NAJM'!",
+      "tanya": "Susun kata 'Bintang' (Latin): 'Najm'!",
       "gambar": "⭐",
-      "jawaban": "NAJM"
+      "jawaban": "Najm"
     }
   ]
 });
