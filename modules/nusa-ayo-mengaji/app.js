@@ -306,6 +306,17 @@ function playAudioUrl(url, fallbackText = "", fallbackLang = "ar-SA") {
 }
 
 // --- Navigasi Layar ---
+const ROUTE_KEY = "nusa_mengaji_route_v1";
+function saveRoute(screenName, levelKey = "") {
+  try {
+    sessionStorage.setItem(ROUTE_KEY, JSON.stringify({ view: screenName, level: levelKey }));
+  } catch (_) {}
+  const hash = screenName === "level" && levelKey ? `#level/${levelKey}` : screenName === "menu" ? "#menu" : "#home";
+  try {
+    if (window.location.hash !== hash) history.replaceState(null, "", hash);
+  } catch (_) {}
+}
+
 function showScreen(screenName, title = "NUSA Ayo Mengaji") {
   stopAllAudio();
   state.screen = screenName;
@@ -314,6 +325,7 @@ function showScreen(screenName, title = "NUSA Ayo Mengaji") {
   els.levelView.classList.toggle("hidden", screenName !== "level");
   els.btnBack.classList.toggle("hidden", screenName === "home");
   els.headerTitle.textContent = title;
+  saveRoute(screenName, screenName === "level" ? state.currentLevel || "" : "");
   tryPlayBgm(false);
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -720,3 +732,22 @@ function renderQuiz() {
     renderQuiz();
   });
 }
+
+(function restoreRoute() {
+  const h = (window.location.hash || "").replace(/^#/, "");
+  if (h.startsWith("level/")) {
+    const lk = h.slice(6);
+    if (LEVEL_META[lk]) { openLevel(lk); return; }
+  } else if (h === "menu") {
+    showScreen("menu", "Pilih Level Mengaji");
+    return;
+  }
+  try {
+    const r = JSON.parse(sessionStorage.getItem(ROUTE_KEY) || "null");
+    if (r && r.view === "level" && r.level && LEVEL_META[r.level]) {
+      openLevel(r.level);
+    } else if (r && r.view === "menu") {
+      showScreen("menu", "Pilih Level Mengaji");
+    }
+  } catch (_) {}
+})();
