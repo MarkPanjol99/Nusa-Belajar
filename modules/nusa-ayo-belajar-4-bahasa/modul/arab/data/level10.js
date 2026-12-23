@@ -94,13 +94,13 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Ini' (Latin): 'HADZA'!",
+      "tanya": "Susun kata 'Ini' (Latin): 'Hadza'!",
       "gambar": "👉",
       "jawaban": "HADZA"
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Saya' (Latin): 'ANA'!",
+      "tanya": "Susun kata 'Saya' (Latin): 'Ana'!",
       "gambar": "🙋",
       "jawaban": "ANA"
     }
