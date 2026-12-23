@@ -28,7 +28,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'QITHTHUN (قِطٌّ)' artinya hewan...",
+      "tanya": "Kata 'Qiththun (قِطٌّ)' artinya hewan...",
       "gambar": "🐱",
       "pilihan": [
         "Kucing",
@@ -61,7 +61,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'MA'UN (مَاءٌ)' artinya adalah...",
+      "tanya": "Kata 'Ma'un (مَاءٌ)' artinya adalah...",
       "gambar": "💧",
       "pilihan": [
         "Air",
@@ -72,7 +72,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Arti ucapan 'SYUKRAN (شُكْرًا)' adalah...",
+      "tanya": "Dengarkan! Arti ucapan 'Syukran (شُكْرًا)' adalah...",
       "gambar": "🎁",
       "pilihan": [
         "Terima kasih",
@@ -83,7 +83,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Arti ucapan 'AFWAN (عَفْوًا)' adalah...",
+      "tanya": "Dengarkan! Arti ucapan 'Afwan (عَفْوًا)' adalah...",
       "gambar": "🙇",
       "pilihan": [
         "Maaf / Sama-sama",
@@ -94,7 +94,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Warna 'AHMAR (أَحْمَرُ)' artinya...",
+      "tanya": "Dengarkan! Warna 'Ahmar (أَحْمَرُ)' artinya...",
       "gambar": "🔴",
       "pilihan": [
         "Merah",
@@ -105,7 +105,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'UMMI (أُمِّي)' artinya...",
+      "tanya": "Dengarkan! Kata 'Ummi (أُمِّي)' artinya...",
       "gambar": "👩",
       "pilihan": [
         "Ibuku",
