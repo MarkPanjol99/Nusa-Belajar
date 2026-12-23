@@ -28,7 +28,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'AKHI (أَخِي)' artinya adalah...",
+      "tanya": "Kata 'Akhi (أَخِي)' artinya adalah...",
       "gambar": "👦",
       "pilihan": [
         "Saudara laki-lakiku",
@@ -39,7 +39,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'UKHTI (أُخْتِي)' artinya adalah...",
+      "tanya": "Kata 'Ukhti (أُخْتِي)' artinya adalah...",
       "gambar": "👧",
       "pilihan": [
         "Saudara perempuanku",
@@ -61,7 +61,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'JADDATUN' artinya...",
+      "tanya": "Dengarkan! Kata 'Jaddatun' artinya...",
       "gambar": "👵",
       "pilihan": [
         "Nenek",
@@ -72,7 +72,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'ABUN' artinya...",
+      "tanya": "Dengarkan! Kata 'Abun' artinya...",
       "gambar": "👨",
       "pilihan": [
         "Ayah",
@@ -94,13 +94,13 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Ibuku' (Latin): 'UMMI'!",
+      "tanya": "Susun kata 'Ibuku' (Latin): 'Ummi'!",
       "gambar": "👩",
       "jawaban": "UMMI"
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Ayahku' (Latin): 'ABI'!",
+      "tanya": "Susun kata 'Ayahku' (Latin): 'Abi'!",
       "gambar": "👨",
       "jawaban": "ABI"
     }
