@@ -208,12 +208,24 @@
     });
   }
 
+  const ROUTE_KEY = 'nusa_menggambar_route_v1';
+  function saveRoute(v, levelId = '') {
+    try {
+      sessionStorage.setItem(ROUTE_KEY, JSON.stringify({ view: v, level: levelId }));
+    } catch (_) {}
+    const hash = v === 'level' && levelId ? `#level/${levelId}` : v === 'menu' ? '#menu' : '#home';
+    try {
+      if (window.location.hash !== hash) history.replaceState(null, '', hash);
+    } catch (_) {}
+  }
+
   function showView(v) {
     state.view = v;
     homeView.classList.toggle('hidden', v !== 'home');
     menuView.classList.toggle('hidden', v !== 'menu');
     levelView.classList.toggle('hidden', v !== 'level');
     btnBack.classList.toggle('hidden', v === 'home');
+    saveRoute(v, v === 'level' ? (state.levelId || '') : '');
     if (v !== 'level' && pulseFrame) {
       cancelAnimationFrame(pulseFrame);
       pulseFrame = null;
@@ -584,4 +596,24 @@
 
   updateAudioButtons();
   updateStats();
+  (function restoreRoute() {
+    const h = (window.location.hash || '').replace(/^#/, '');
+    if (h.startsWith('level/')) {
+      const lid = h.slice(6);
+      if (LEVEL_NAMES[lid]) { openLevel(lid); return; }
+    } else if (h === 'menu') {
+      showView('menu');
+      return;
+    }
+    try {
+      const r = JSON.parse(sessionStorage.getItem(ROUTE_KEY) || 'null');
+      if (r && r.view === 'level' && r.level && LEVEL_NAMES[r.level]) {
+        openLevel(r.level);
+        return;
+      } else if (r && r.view === 'menu') {
+        showView('menu');
+        return;
+      }
+    } catch (_) {}
+  })();
 })();
