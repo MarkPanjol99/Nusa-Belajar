@@ -28,7 +28,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'BABUN (بَابٌ)' artinya adalah...",
+      "tanya": "Kata 'Babun (بَابٌ)' artinya adalah...",
       "gambar": "🚪",
       "pilihan": [
         "Pintu",
@@ -50,7 +50,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'MAKTABUN (مَكْتَبٌ)' artinya...",
+      "tanya": "Kata 'Maktabun (مَكْتَبٌ)' artinya...",
       "gambar": "🖥️",
       "pilihan": [
         "Meja",
@@ -61,7 +61,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'HAQIBAH (حَقِيبَةٌ)' artinya...",
+      "tanya": "Dengarkan! Kata 'Haqibah (حَقِيبَةٌ)' artinya...",
       "gambar": "🎒",
       "pilihan": [
         "Tas",
@@ -72,7 +72,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'MASJID (مَسْجِدٌ)' artinya...",
+      "tanya": "Dengarkan! Kata 'Masjid (مَسْجِدٌ)' artinya...",
       "gambar": "🕌",
       "pilihan": [
         "Masjid",
@@ -94,15 +94,15 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Buku' (Latin): 'KITAB'!",
+      "tanya": "Susun kata 'Buku' (Latin): 'Kitab'!",
       "gambar": "📘",
-      "jawaban": "KITAB"
+      "jawaban": "Kitab"
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Pintu' (Latin): 'BABUN'!",
+      "tanya": "Susun kata 'Pintu' (Latin): 'Babun'!",
       "gambar": "🚪",
-      "jawaban": "BABUN"
+      "jawaban": "Babun"
     }
   ]
 });
