@@ -94,15 +94,15 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Salam' (Latin): 'SALAM'!",
+      "tanya": "Susun kata 'Salam' (Latin): 'Salam'!",
       "gambar": "🤝",
-      "jawaban": "SALAM"
+      "jawaban": "Salam"
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Baik' (Latin): 'KHAIR'!",
+      "tanya": "Susun kata 'Baik' (Latin): 'Khair'!",
       "gambar": "👍",
-      "jawaban": "KHAIR"
+      "jawaban": "Khair"
     }
   ]
 });
