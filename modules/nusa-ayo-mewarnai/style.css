@@ -695,3 +695,22 @@ html, body {
 /* ANTI-FLASH SAAT REFRESH */
 html.start-level #homeView,
 html.start-studio #homeView { display: none !important; }
+
+/* === Fix tombol Hub agar tidak terpotong di HP === */
+@media (max-width: 600px) {
+  .nusa-topbar {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 8px 10px;
+  }
+  .topbar-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 5px;
+    width: 100%;
+  }
+  .tb-pill {
+    font-size: 0.72rem;
+    padding: 5px 9px;
+  }
+}
