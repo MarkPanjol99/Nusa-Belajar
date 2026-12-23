@@ -28,7 +28,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Buah 'TAMRUN (تَمْرٌ)' artinya adalah...",
+      "tanya": "Buah 'Tamrun (تَمْرٌ)' artinya adalah...",
       "gambar": "🌴",
       "pilihan": [
         "Kurma",
@@ -50,7 +50,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PILIHAN",
-      "tanya": "Kata 'KHUBZUN (خُبْزٌ)' artinya...",
+      "tanya": "Kata 'Khubzun (خُبْزٌ)' artinya...",
       "gambar": "🍞",
       "pilihan": [
         "Roti",
@@ -61,7 +61,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Buah 'INABUN (عِنَبٌ)' artinya...",
+      "tanya": "Dengarkan! Buah 'Inabun (عِنَبٌ)' artinya...",
       "gambar": "🍇",
       "pilihan": [
         "Anggur",
@@ -72,7 +72,7 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "AUDIO",
-      "tanya": "Dengarkan! Kata 'RUZZUN (رُزٌّ)' artinya...",
+      "tanya": "Dengarkan! Kata 'Ruzzun (رُزٌّ)' artinya...",
       "gambar": "🍚",
       "pilihan": [
         "Nasi",
@@ -94,15 +94,15 @@ window.BANK_ARAB.push({
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Pisang' (Latin): 'MAUZ'!",
+      "tanya": "Susun kata 'Pisang' (Latin): 'Mauz'!",
       "gambar": "🍌",
-      "jawaban": "MAUZ"
+      "jawaban": "Mauz"
     },
     {
       "tipe": "PUZZLE",
-      "tanya": "Susun kata 'Nasi' (Latin): 'RUZZ'!",
+      "tanya": "Susun kata 'Nasi' (Latin): 'Ruzz'!",
       "gambar": "🍚",
-      "jawaban": "RUZZ"
+      "jawaban": "Ruzz"
     }
   ]
 });
